@@ -1,0 +1,4 @@
+*Alumno:* Nelly Ximena Lugo Guerrero
+*Número de Control:*23151232 
+*Carrera:* Ingeniería en tecnologías de la información y comunicaciones
+*Descripción del sistema:* Este sistema es una aplicación web académica que permite gestionar de forma sencilla y organizada la información de estudiantes y sus carreras. Facilita el registro, edición y eliminación de estudiantes, así como la administración de las carreras disponibles en una base de datos mysql.
